@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Marketing Campaign Decision & Optimization Agent",
+  "description": "Evidence-driven hybrid RAG and agentic AI marketing campaign budget optimization, multimodal creative analysis, and automated evaluation workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
